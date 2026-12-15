@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+// Cores e fontes do site. O Quarto usa estas variáveis do Bootstrap
+// para montar todo o tema (texto, links, barra de navegação, botões).
+
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;600&display=swap');
+
+$azul:     #0b1f4b;   // cor principal (azul oxford)
+$magenta:  #e0115f;   // cor de destaque
+$cinza:    #4a5878;   // texto secundário
+$linha:    #dde3ef;   // bordas finas
+
+$body-bg:    #ffffff;
+$body-color: $azul;
+$primary:    $magenta;
+$link-color: $magenta;
+
+$font-family-sans-serif: 'Red Hat Text', system-ui, sans-serif;
+$headings-font-family:   'Red Hat Display', system-ui, sans-serif;
+$headings-font-weight:   700;
+$headings-color:         $azul;
+
+$navbar-bg: rgba(255, 255, 255, 0.85);
+$navbar-fg: $azul;
+$navbar-hl: $magenta;
+
+$footer-bg: transparent;
+
+/*-- scss:rules --*/
+.navbar {
+  border-bottom: 1px solid $linha;
+  backdrop-filter: blur(6px);
+}
+.navbar-brand .navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 700;
+}

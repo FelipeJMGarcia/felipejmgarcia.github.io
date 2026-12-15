@@ -51,9 +51,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Felipe José Miguel Garcia",
+    "title": "Felipe J. M. Garcia",
     "section": "",
-    "text": "I am an academic researcher focused on [Environmental Economics / Public Policy], with a particular interest in [e.g., Brazilian Amazon deforestation, public expenditure analysis]. My research combines [Econometrics / Data Science] with large-scale administrative datasets.\nCurrently, I am [Your Position] at [Your Institution]."
+    "text": "Felipe José Miguel Garcia\n\nPhD student in Political Science. I evaluate public policy through the lens of the public budget, using econometrics and LLM methods.\n\nResearch GitHub Google Scholar Email\n\n\n\n\nFG"
   },
   {
     "objectID": "index.html#bio",
@@ -65,9 +65,9 @@
   {
     "objectID": "index.html#research-interests",
     "href": "index.html#research-interests",
-    "title": "Felipe José Miguel Garcia",
-    "section": "Research Interests",
-    "text": "Research Interests\n\nEnvironmental Economics: Deforestation dynamics, land use, and sustainability policies.\nPublic Policy Evaluation: Impact of government spending on regional development.\nData Science in Economics: Applied econometrics and causal inference."
+    "title": "Felipe J. M. Garcia",
+    "section": "Research interests",
+    "text": "Research interests\n\nPublic budget and fiscal policy\nPublic policy evaluation\nQuantitative methods and LLMs for political science"
   },
   {
     "objectID": "index.html#latest-news",
@@ -124,5 +124,19 @@
     "title": "CV",
     "section": "Short Bio",
     "text": "Short Bio\nA brief version of your CV highlights…"
+  },
+  {
+    "objectID": "index.html#current-work",
+    "href": "index.html#current-work",
+    "title": "Felipe J. M. Garcia",
+    "section": "Current work",
+    "text": "Current work\nHow budget allocation shapes public policy outcomes."
+  },
+  {
+    "objectID": "index.html#teaching",
+    "href": "index.html#teaching",
+    "title": "Felipe J. M. Garcia",
+    "section": "Teaching",
+    "text": "Teaching\nTeaching assistant in quantitative methods for political science and public policy."
   }
 ]
