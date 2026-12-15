@@ -1,5 +1,5 @@
 ---
-pagetitle: "Felipe J. M. Garcia"
+pagetitle: "Felipe José Miguel Garcia"
 toc: false
 page-layout: full
 ---
@@ -14,7 +14,7 @@ Felipe José Miguel Garcia
 PhD student in Political Science. I evaluate public policy through the lens of the public budget, using econometrics and LLM methods.
 
 ::: {.botoes}
-[Research](research.qmd){.principal} [GitHub](https://github.com/felipejmgarcia) [Google Scholar](https://scholar.google.com) [Email](mailto:your.email@example.com)
+[Research](research.qmd){.principal} [GitHub](https://github.com/felipejmgarcia) [Google Scholar](https://scholar.google.com/citations?user=iqB4LbMAAAAJ&hl=pt-BR) [Email](mailto:felipejmgarcia@usp.br)
 :::
 :::
 
